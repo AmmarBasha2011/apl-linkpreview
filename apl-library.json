@@ -1,20 +1,20 @@
 {
-  "name": "linkpreview",
-  "package": "linkpreview",
-  "version": "1.0.0",
-  "title": "مكتبة linkpreview — مكتبة linkpreview للغة APL للغة APL",
-  "description": "مكتبة linkpreview للغة APL. كلمات عربية للغة APL تلف حزمة linkpreview.",
-  "entry": "linkpreview_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "linkpreview"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "linkpreview"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-linkpreview"
+ "name": "linkpreview",
+ "package": "linkpreview",
+ "version": "1.0.0",
+ "title": "مكتبة linkpreview للغة APL",
+ "description": "مكتبة linkpreview للغة APL. كلمات عربية للغة APL تلف حزمة linkpreview.",
+ "entry": "linkpreview_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "linkpreview"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "linkpreview"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-linkpreview"
 }
