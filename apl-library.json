@@ -3,7 +3,7 @@
  "package": "linkpreview",
  "version": "1.0.0",
  "title": "مكتبة linkpreview للغة APL",
- "description": "مكتبة linkpreview للغة APL. كلمات عربية للغة APL تلف حزمة linkpreview.",
+ "description": "جلب معاينات الروابط بأسماء عربية: بطاقات تويتر وبيانات JSON-LD.",
  "entry": "linkpreview_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
